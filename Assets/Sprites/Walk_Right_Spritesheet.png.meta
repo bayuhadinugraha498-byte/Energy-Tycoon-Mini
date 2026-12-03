@@ -1,0 +1,320 @@
+fileFormatVersion: 2
+guid: acf2ea55f9307e94cb3bb4cd6b63fcf3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6351354687815355057
+    second: Chibi Girl Walking Sprite Sheet (1)_0
+  - first:
+      213: 2131632624746919207
+    second: Chibi Girl Walking Sprite Sheet (1)_1
+  - first:
+      213: -6802731848939298250
+    second: Chibi Girl Walking Sprite Sheet (1)_2
+  - first:
+      213: 6022427520205951888
+    second: Chibi Girl Walking Sprite Sheet (1)_3
+  - first:
+      213: 3573707175526425511
+    second: Chibi Girl Walking Sprite Sheet (1)_4
+  - first:
+      213: -4714363977917984103
+    second: Chibi Girl Walking Sprite Sheet (1)_5
+  - first:
+      213: -4303684259121295674
+    second: Chibi Girl Walking Sprite Sheet (1)_6
+  - first:
+      213: 7695348169118566018
+    second: Chibi Girl Walking Sprite Sheet (1)_7
+  - first:
+      213: -726899848733999289
+    second: Chibi Girl Walking Sprite Sheet (1)_8
+  - first:
+      213: 5757723406074535847
+    second: Chibi Girl Walking Sprite Sheet (1)_9
+  - first:
+      213: 6960527593602833347
+    second: Chibi Girl Walking Sprite Sheet (1)_10
+  - first:
+      213: 7757962954317501303
+    second: Chibi Girl Walking Sprite Sheet (1)_11
+  - first:
+      213: 6127216728625750403
+    second: Chibi Girl Walking Sprite Sheet (1)_12
+  - first:
+      213: -2285450401437782055
+    second: Chibi Girl Walking Sprite Sheet (1)_13
+  - first:
+      213: -4921858026268665751
+    second: Chibi Girl Walking Sprite Sheet (1)_14
+  - first:
+      213: -1803392715008807173
+    second: Chibi Girl Walking Sprite Sheet (1)_15
+  - first:
+      213: 4710982658964775655
+    second: Chibi Girl Walking Sprite Sheet (1)_16
+  - first:
+      213: 6279190289243429948
+    second: Chibi Girl Walking Sprite Sheet (1)_17
+  - first:
+      213: -6006790696471623296
+    second: Chibi Girl Walking Sprite Sheet (1)_18
+  - first:
+      213: 2542534993185526968
+    second: Chibi Girl Walking Sprite Sheet (1)_19
+  - first:
+      213: 140491352510533210
+    second: Chibi Girl Walking Sprite Sheet (1)_20
+  - first:
+      213: 4788897921288098225
+    second: Chibi Girl Walking Sprite Sheet (1)_21
+  - first:
+      213: 7420101941660987522
+    second: Chibi Girl Walking Sprite Sheet (1)_22
+  - first:
+      213: -4385752621057310824
+    second: Chibi Girl Walking Sprite Sheet (1)_23
+  - first:
+      213: -4522789330353417727
+    second: Chibi Girl Walking Sprite Sheet (1)_24
+  - first:
+      213: 2559915196543876472
+    second: Chibi Girl Walking Sprite Sheet (1)_25
+  - first:
+      213: 411244097326593077
+    second: Chibi Girl Walking Sprite Sheet (1)_26
+  - first:
+      213: -2184312345450625838
+    second: Chibi Girl Walking Sprite Sheet (1)_27
+  - first:
+      213: -9173214497381949556
+    second: Chibi Girl Walking Sprite Sheet (1)_28
+  - first:
+      213: -9034405931504883716
+    second: Chibi Girl Walking Sprite Sheet (1)_29
+  - first:
+      213: -1393379511122383447
+    second: Chibi Girl Walking Sprite Sheet (1)_30
+  - first:
+      213: -5244505836888526007
+    second: Chibi Girl Walking Sprite Sheet (1)_31
+  - first:
+      213: -4239829973588282752
+    second: Chibi Girl Walking Sprite Sheet (1)_32
+  - first:
+      213: -3201245259843500056
+    second: Chibi Girl Walking Sprite Sheet (1)_33
+  - first:
+      213: 1797281268209491562
+    second: Chibi Girl Walking Sprite Sheet (1)_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 28
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Walk_Right_Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd6d1751324ff6a47a885df8fb84c4d4
+      internalID: -1945244722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Right_Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24bf5fca1478b245a339918fac25842
+      internalID: 429338795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Right_Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5643bd16c46b2ec49b80170869011a4d
+      internalID: -645301274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Right_Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 1024
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d689c88945a4304092dc06caa555324
+      internalID: 244064341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 03000cf62ea93fc49ae35e6083130ba5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":384.0,"y":1024.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: False
+    nameFileIdTable:
+      Walk_Right_Spritesheet_0: -1945244722
+      Walk_Right_Spritesheet_1: 429338795
+      Walk_Right_Spritesheet_2: -645301274
+      Walk_Right_Spritesheet_3: 244064341
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
